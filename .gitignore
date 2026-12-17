@@ -1,0 +1,15 @@
+node_modules/
+*.log
+*.tmp
+.DS_Store
+
+# never commit credentials / tokens
+.env
+.env.*
+*.credentials
+*.pat
+.pat
+orca-jira-credentials
+
+# local test output
+coverage/

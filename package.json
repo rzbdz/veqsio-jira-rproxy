@@ -1,0 +1,26 @@
+{
+  "name": "veqsio-jira-rproxy",
+  "version": "1.0.0",
+  "description": "Small Jira-compatibility reverse proxy in front of Veqsio (8089 -> 8088) for Orca's native Jira integration",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "veqsio-jira-rproxy": "./jira-proxy.mjs"
+  },
+  "scripts": {
+    "start": "node jira-proxy.mjs",
+    "test": "node --test",
+    "check": "node --check jira-proxy.mjs"
+  },
+  "files": [
+    "jira-proxy.mjs",
+    "install-jira-proxy.sh",
+    "verify-jira-proxy.sh",
+    "README.md",
+    "LICENSE"
+  ]
+}
